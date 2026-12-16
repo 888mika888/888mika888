@@ -10,8 +10,8 @@ count:
 
 look:
   style: dotmatrix
-  color: blue
-  background: "071426"
+  color: mono
+  background: "000000"
   animations: true
 
 cards:

@@ -43,7 +43,7 @@
        alt="GitHub Languages">
 </p>
 <p align="center">
-  <img src="uryu_banner.gif" width="498"/>
+  <img src="funnybanner.jpg" width="498"/>
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/888mika888/888mika888/cards/summary-dark.svg"
